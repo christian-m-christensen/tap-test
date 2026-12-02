@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Test D, automatic step</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-test="hop">
+<main>
+  <p class="tag">Test D · <span id="browser">browser not detected</span></p>
+  <h1>Automatic step</h1>
+  <p>Going on by itself. Do not touch the screen.</p>
+  <form id="next" method="get" action="hop.html">
+    <input type="hidden" name="step" value="2">
+  </form>
+  <form id="go" method="get" action="https://api.hoxhunt.com/ios/finish-sso">
+    <input type="hidden" name="token" value="tap-test">
+  </form>
+</main>
+<script src="tap.js"></script>
+</body>
+</html>

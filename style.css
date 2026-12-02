@@ -1,0 +1,92 @@
+:root {
+  color-scheme: light dark;
+  --text: #16181d;
+  --muted: #5b6270;
+  --page: #ffffff;
+  --panel: #f1f3f6;
+  --accent: #1257d6;
+  --on-accent: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f1f3f6;
+    --muted: #a3abb8;
+    --page: #111318;
+    --panel: #1d2028;
+    --accent: #7aa7ff;
+    --on-accent: #0b1220;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+h1 {
+  margin: 0.25rem 0 1rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.tag {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.btn {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+}
+
+pre {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 12px;
+  background: var(--panel);
+  font: 0.85rem/1.6 ui-monospace, Menlo, monospace;
+  white-space: pre-wrap;
+  word-break: break-all;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+ol {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}

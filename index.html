@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tap test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-test="index">
+<main>
+  <p class="tag">Tap test · <span id="browser">browser not detected</span></p>
+  <h1>Does the browser hand over to the app?</h1>
+  <ol>
+    <li>Copy the four links below and paste them into a new note in Notes. Tap Done so they turn into links.</li>
+    <li>Open each test by tapping its link in Notes. Do not open the tests from this page.</li>
+    <li>For each test, write down what you end up on: the app, or a page saying "Forbidden".</li>
+  </ol>
+  <pre id="links">Test A: a.html
+Test B: b.html
+Test C: c.html
+Test D: d.html</pre>
+  <button class="btn" id="copy" type="button">Copy the four links</button>
+  <p class="note" id="copied" role="status"></p>
+  <p class="note">Run all four with one default browser, then change the default browser and run them again.</p>
+</main>
+<script src="tap.js"></script>
+</body>
+</html>
